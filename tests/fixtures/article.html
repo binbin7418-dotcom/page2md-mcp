@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Messy Article Fixture</title>
+</head>
+<body>
+<nav>Site menu CHROME-NAV-MARKER</nav>
+<article>
+<h1>The Messy Article &amp; Its Discontents</h1>
+<p>An opening paragraph with <strong>bold claims</strong>, some
+<em>emphasis</em>, an inline <code>code()</code> call, and a
+<a href="/relative/link">relative link</a> plus an
+<a href="https://example.com/absolute">absolute link</a>.</p>
+
+<h2>A nested list section</h2>
+<ul>
+  <li>First top item
+    <ul>
+      <li>Nested child one</li>
+      <li>Nested child two
+        <ol>
+          <li>Deep ordered alpha</li>
+          <li>Deep ordered beta</li>
+        </ol>
+      </li>
+    </ul>
+  </li>
+  <li>Second top item</li>
+</ul>
+
+<h2>Steps</h2>
+<ol>
+  <li>Do the first thing</li>
+  <li>Do the second thing</li>
+</ol>
+
+<h2>Data table</h2>
+<table>
+  <thead>
+    <tr><th>Plan</th><th>Pages</th><th>Price</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Free</td><td>1,000</td><td>$0</td></tr>
+    <tr><td>Pro</td><td>5,000</td><td>$9</td></tr>
+    <tr><td>Pipe | in cell</td><td>10</td><td>$1</td></tr>
+  </tbody>
+</table>
+
+<h2>Code sample</h2>
+<pre>def convert(url):
+    if not url:
+        raise ValueError("empty")
+    return fetch(url)  # CODE-BLOCK-UNIQUE</pre>
+
+<blockquote>
+  <p>A wise reader once said: never trust a converter that only
+  returns the visible tab. QUOTE-UNIQUE</p>
+</blockquote>
+
+<p>An image follows: <img src="/img/diagram.png" alt="Pipeline diagram ALT-TEXT-UNIQUE"></p>
+
+<h2>Unclosed mess
+<p>This paragraph never closes its parent heading properly and the
+document just ends. TRAILING-UNIQUE
+</article>
+<footer>CHROME-FOOTER-MARKER</footer>
+</body>
+</html>

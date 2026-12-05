@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tabbed Docs Fixture - Install Guide</title>
+<style>.tabs__panel { border: 1px solid #ccc; }</style>
+<script>var tracker = "SCRIPT-MARKER-SHOULD-NOT-APPEAR";</script>
+</head>
+<body>
+<nav class="navbar">
+  <a href="/">Home</a> <a href="/docs">Docs</a> CHROME-NAV-MARKER
+</nav>
+<main>
+<h1>Install Guide</h1>
+<p>Choose your platform below. Every tab matters - users on any OS need
+their own steps, not just the default one.</p>
+
+<div class="tabs-container">
+  <ul role="tablist" class="tabs">
+    <li role="tab" class="tabs__item tabs__item--active">macOS</li>
+    <li role="tab" class="tabs__item">Windows</li>
+    <li role="tab" class="tabs__item">Linux</li>
+  </ul>
+  <div role="tabpanel" class="tabs__panel" id="panel-mac">
+    <h2>macOS steps</h2>
+    <p>Run <code>brew install widget</code> and then restart the shell.
+    PANEL-ONE-MACOS-UNIQUE</p>
+  </div>
+  <div role="tabpanel" class="tabs__panel" id="panel-win" hidden>
+    <h2>Windows steps</h2>
+    <p>Download the installer from the releases page and run it as a
+    regular user. PANEL-TWO-WINDOWS-UNIQUE</p>
+    <pre>winget install Widget.Tool</pre>
+  </div>
+  <div role="tabpanel" class="tabs__panel" id="panel-linux" style="display:none">
+    <h2>Linux steps</h2>
+    <p>Use your package manager: <code>sudo apt install widget</code>.
+    PANEL-THREE-LINUX-UNIQUE</p>
+  </div>
+</div>
+
+<h2>Troubleshooting</h2>
+<details>
+  <summary>Widget fails to start on port 8080</summary>
+  <p>Another process is holding the port. Find it with
+  <code>lsof -i :8080</code> and stop it. DETAILS-PANEL-UNIQUE</p>
+</details>
+<details>
+  <summary>Where are the logs?</summary>
+  <p>Logs live in <code>~/.widget/logs</code> and rotate daily.
+  DETAILS-SECOND-UNIQUE</p>
+</details>
+
+<p>That is everything on this page.</p>
+</main>
+<footer class="footer">
+  <p>Copyright nobody. CHROME-FOOTER-MARKER</p>
+</footer>
+</body>
+</html>

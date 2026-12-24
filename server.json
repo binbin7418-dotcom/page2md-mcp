@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.binbin7418-dotcom/page2md-mcp",
+  "title": "Page2MD",
+  "description": "Convert any URL to clean Markdown with a completeness report. Local extraction is free; optional hosted deep mode.",
+  "repository": {
+    "url": "https://github.com/binbin7418-dotcom/page2md-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/binbin7418-dotcom/page2md-mcp:1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "PAGE2MD_RAPIDAPI_KEY",
+          "description": "Optional. RapidAPI key enabling hosted deep mode (JS-rendered and paywalled pages). Without it, local mode is used.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

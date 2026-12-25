@@ -1,0 +1,7 @@
+# Smithery manifest — remote streamable-HTTP endpoint (no key required).
+# Note 2026-12-25: Smithery stopped documented submissions (Oct 31, 2026);
+# kept ready in case curated intake reopens. Official MCP Registry is the
+# live distribution path (server.json in this repo).
+startCommand:
+  type: url
+  url: https://page2md-api.pages.dev/mcp

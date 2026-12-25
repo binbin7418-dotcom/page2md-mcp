@@ -10,6 +10,20 @@ silent.
 
 Pure Python standard library — no dependencies, nothing to pip install.
 
+## Use it in 30 seconds (free remote MCP, no key)
+
+```json
+{ "mcpServers": { "page2md": { "url": "https://page2md-api.pages.dev/mcp" } } }
+```
+
+Claude Code: `claude mcp add --transport http page2md https://page2md-api.pages.dev/mcp`
+
+Free trial: 10 calls/min/IP, output truncated at 30,000 chars (flagged,
+never silent). Local stdio: `npx -y page2md-mcp` or `python3 mcp_server.py`.
+Whole-site pack $5 one-time at https://newkwlab.com/page2md/ — no
+per-page credit multiplier. Benchmark: 157/200 vs Defuddle 150/200
+(DOI 10.57967/hf/12671).
+
 ## MCP server
 
 This repo is a **Model Context Protocol (MCP) server**: `mcp_server.py`

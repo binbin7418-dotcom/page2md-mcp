@@ -1,0 +1,43 @@
+{
+  "author": "NewKwLab",
+  "bin": {
+    "page2md-mcp": "bin/page2md-mcp.js"
+  },
+  "bugs": {
+    "url": "https://github.com/binbin7418-dotcom/page2md-mcp/issues"
+  },
+  "description": "MCP server: docs pages to clean Markdown, tab panels and code preserved, completeness report. Free remote endpoint, no key; local zero-dependency Python.",
+  "engines": {
+    "node": ">=14"
+  },
+  "files": [
+    "bin/",
+    "mcp_server.py",
+    "converter.py",
+    "README.md",
+    "SETUP.md",
+    "LICENSE"
+  ],
+  "homepage": "https://newkwlab.com/page2md/",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "markdown",
+    "url-to-markdown",
+    "rag",
+    "documentation",
+    "web-scraping"
+  ],
+  "license": "MIT",
+  "name": "page2md-mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/binbin7418-dotcom/page2md-mcp.git"
+  },
+  "scripts": {
+    "start": "node bin/page2md-mcp.js",
+    "test": "python3 tests/run_tests.py"
+  },
+  "version": "1.1.0",
+  "mcpName": "io.github.binbin7418-dotcom/page2md-mcp"
+}

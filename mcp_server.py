@@ -28,12 +28,13 @@ import sys
 import converter
 
 SERVER_NAME = "page2md"
-SERVER_VERSION = "1.0.0"
+SERVER_VERSION = "1.1.0"
 DEFAULT_PROTOCOL_VERSION = "2024-11-05"
 
 TOOLS = [
     {
         "name": "url_to_markdown",
+        "title": "Convert URL / docs page to Markdown",
         "description": (
             "Fetch a web page and convert its real content to clean "
             "Markdown: headings, paragraphs, links, images, lists, "
@@ -57,6 +58,7 @@ TOOLS = [
             },
             "required": ["url"],
         },
+        "annotations": {"readOnlyHint": True, "openWorldHint": True},
     },
 ]
 

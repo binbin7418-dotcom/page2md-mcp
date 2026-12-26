@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "description": "Convert docs pages to clean Markdown for RAG. Tab panels and code preserved, completeness count on every response. Free remote, no key, no install.",
+  "description": "Convert docs pages to clean Markdown for RAG. Tab panels and code preserved.",
   "name": "io.github.binbin7418-dotcom/page2md-mcp",
   "packages": [
     {

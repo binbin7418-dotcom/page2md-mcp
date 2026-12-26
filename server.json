@@ -1,35 +1,44 @@
 {
-    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-    "description": "Docs pages to Markdown: tab panels and code preserved, completeness flags. Free remote, no key.",
-    "name": "io.github.binbin7418-dotcom/page2md-mcp",
-    "packages": [
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "description": "Convert docs pages to clean Markdown for RAG. Tab panels and code preserved, completeness count on every response. Free remote, no key, no install.",
+  "name": "io.github.binbin7418-dotcom/page2md-mcp",
+  "packages": [
+    {
+      "environmentVariables": [
         {
-            "environmentVariables": [
-                {
-                    "description": "Optional. RapidAPI key enabling hosted deep mode (JS-rendered and paywalled pages). Without it, local mode is used.",
-                    "isRequired": false,
-                    "isSecret": true,
-                    "name": "PAGE2MD_RAPIDAPI_KEY"
-                }
-            ],
-            "identifier": "ghcr.io/binbin7418-dotcom/page2md-mcp:1.0.0",
-            "registryType": "oci",
-            "transport": {
-                "type": "stdio"
-            }
+          "description": "Optional. RapidAPI key enabling hosted deep mode (JS-rendered and paywalled pages). Without it, local mode is used.",
+          "isRequired": false,
+          "isSecret": true,
+          "name": "PAGE2MD_RAPIDAPI_KEY"
         }
-    ],
-    "remotes": [
-        {
-            "type": "streamable-http",
-            "url": "https://page2md-api.pages.dev/mcp"
-        }
-    ],
-    "repository": {
-        "source": "github",
-        "url": "https://github.com/binbin7418-dotcom/page2md-mcp"
-    },
-    "title": "Page2MD",
-    "version": "1.1.0",
-    "websiteUrl": "https://newkwlab.com/page2md/"
+      ],
+      "identifier": "ghcr.io/binbin7418-dotcom/page2md-mcp:1.0.0",
+      "registryType": "oci",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://page2md-api.pages.dev/mcp"
+    }
+  ],
+  "repository": {
+    "source": "github",
+    "url": "https://github.com/binbin7418-dotcom/page2md-mcp"
+  },
+  "title": "Page2MD \u2014 Docs to Markdown, Every Tab Included",
+  "version": "1.1.1",
+  "websiteUrl": "https://newkwlab.com/page2md/",
+  "icons": [
+    {
+      "src": "https://newkwlab.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ]
 }

@@ -1,4 +1,4 @@
-# Page2MD
+# Page2MD — Docs to Markdown, Every Tab Included
 
 **Paste a URL, get the page's real content back as clean Markdown** —
 headings, links, images, lists, code blocks and tables, with nav and

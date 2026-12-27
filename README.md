@@ -1,3 +1,5 @@
+> **Free Chrome Extension:** https://chromewebstore.google.com/detail/shopify-product-exporter/innpfdkhcoajoddbehlipcjjogfdhhfp · **$9 trial:** https://newkwlab.com/go/competitor-trial
+
 # Page2MD — Docs to Markdown, Every Tab Included
 
 **Paste a URL, get the page's real content back as clean Markdown** —
@@ -63,6 +65,7 @@ Add it to any MCP client (e.g. Claude Desktop `claude_desktop_config.json`):
 ```
 
 The `PAGE2MD_RAPIDAPI_KEY` env var is optional — without it the free
+
 local converter runs; with it, conversions go to the hosted Page2MD API
 on RapidAPI (see "Deep mode" below).
 

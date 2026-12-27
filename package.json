@@ -38,6 +38,6 @@
     "start": "node bin/page2md-mcp.js",
     "test": "python3 tests/run_tests.py"
   },
-  "version": "1.1.2",
+  "version": "1.1.3",
   "mcpName": "io.github.binbin7418-dotcom/page2md-mcp"
 }

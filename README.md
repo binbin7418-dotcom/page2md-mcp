@@ -1,4 +1,4 @@
-> **Free Chrome Extension:** https://chromewebstore.google.com/detail/shopify-product-exporter/innpfdkhcoajoddbehlipcjjogfdhhfp · **$9 trial:** https://newkwlab.com/go/competitor-trial
+> **Page2MD:** https://newkwlab.com/page2md/ · **RapidAPI:** https://rapidapi.com/binbin7418/api/page2md-url-to-clean-markdown-api?utm_source=github&utm_medium=readme&utm_campaign=page2md_mcp
 
 # Page2MD — Docs to Markdown, Every Tab Included
 
